@@ -1,0 +1,46 @@
+app:
+  id: "7720808442251755547"
+  name: 书中境
+  slogan: 翻开一本书，用文字生成可环绕观赏的 3D 世界
+  description: |
+    【PICO Space Program 参赛作品】《书中境》是一款面向 PICO Spatial 的沉浸式阅读与立体场景体验应用。翻开一本书，文字中的世界会以可环绕观赏的立体场景呈现在眼前。
+
+    核心能力：
+    - 书架与场景目录：一级页选择《透明的红萝卜》《边城》《呼兰河传》等书籍，双击进入对应场景目录。
+    - Volumetric 立体场景：内置「大槐树」「村口」「民房」结构化 3D 场景，采用 PhysicallyBasedMaterial 材质、方向光与阴影、飘落树叶与炊烟粒子及氛围雾色。
+    - 文字生成场景：在场景窗口底部输入想要的画面，调用大模型生成 3D 场景（需配置模型密钥；未配置时自动回退到本地预设场景）。
+    - 360° 观赏与互动：拖拽旋转场景并轻微俯仰，点击场景主体走近/退回，右上角「返回」回到场景目录。
+  tags:
+    - 教育学习
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+    - assets/detail-5.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: "1.0.0"
+  notes: |
+    首个版本（1.0.0）：
+    - 新增书架首页、书籍场景目录与页面切换
+    - 新增「大槐树」「村口」「民房」三个 Volumetric 3D 场景
+    - 新增 PBR 材质、光照阴影、粒子与氛围雾效渲染规则
+    - 新增拖拽 360° 旋转与点击走近/退回交互
+    - 接入大模型文字生成场景，未配置密钥时自动回退本地预设
+    - 隐藏场景背后的二级页界面，返回后正常恢复
+build:
+  repo_url: https://github.com/GQ0201/BookRealm
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Claude Code
+  ai_model: deepseek-v4-flash
+  features:
+    - none
+  teammates:
+    - 赵福

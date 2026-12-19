@@ -47,3 +47,4 @@ __pycache__/
 
 # Vibe Lab publishing inputs (vibelab.yaml itself IS committed)
 /assets/
+.vibelab/
